@@ -14,14 +14,8 @@ A simple Python tool that checks if websites are available.
 - Requests library
 
 ## Example Output
-Website: https://google.com
-Online! Status: 200 Response: 1.09s
+<img width="710" height="637" alt="website&#39;s statuses picture" src="https://github.com/user-attachments/assets/e30a53ac-204b-4e84-ae42-78fc6fa09371" />
 
-Website: https://github.com
-Online! Status: 200 Response: 0.5s
-
-Website: https://steam.com
-Error: Cannot Connect
 
 ## How to run
 Install dependencies:
